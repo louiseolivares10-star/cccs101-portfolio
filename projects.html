@@ -7,45 +7,49 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<header class="site-header">
-    <div class="logo">
-        <a href="index.html">CCCS 101 Portfolio</a>
-    </div>
-<nav class="main-nav" aria-label="Main Navigation">
-    <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
-        <li><a href="domains.html">Domains</a></li>
-        <li><a href="reflections.html">Reflections</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
-</header>
+    <header class="site-header">
+        <div class="logo">
+            <a href="index.html">CCCS 101 Portfolio</a>
+        </div>
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+                <li><a href="domains.html">Domains</a></li>
+                <li><a href="reflections.html">Reflections</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<main id="main-content" class="container">
+    <main id="main-content" class="container">
 
-<h1>Projects</h1>
+        <section class="hero-section">
+            <h1>Projects</h1>
+        </section>
 
-<section id="computational-thinking">
-    <h2>Computational Thinking</h2>
-    <div class="cards-grid">
-        <article class="card">
-            <h3>Expense Tracker Flowchart</h3>
-            <p class="artifact-meta">Source activity: Baon and Expense Tracker | Type: Flowchart | Skills: Flowchart design, Logical thinking, Decision-making</p>
-            <figure>
-                <img src="assets\images\Expense Summary Report Workflowchart.png" alt="Flowchart of an expense tracker menu loop: after loading records, the program shows seven options, reads a choice, runs the matching function, and returns to the loop until option 7 saves and exits" width="1200" height="1245">
-            </figure>
-            <p><strong>What I did:</strong> I created a flowchart illustrating the main workflow of the Baon and Expense Tracker, showing how the program loads records, displays the menu, processes user choices through different functions, handles invalid inputs, and saves the records before exiting.</p>
-            <p><strong>What I learned:</strong> I learned how to organize a program's workflow using flowcharts, apply looping and decision-making structures, and understand how different functions work together to make a program run efficiently.</p>
-        </article>
+        <!-- Computational Thinking -->
+        <section id="computational-thinking" class="project-group">
+            <h2>Computational Thinking</h2>
+            <div class="cards-grid">
 
-        <article class="card">
-            <h3>Expense Tracker Algorithm</h3>
-            <p class="artifact-meta">Source activity: pseudocode for the Baon and Expense Tracker | Type: Pseudocode | Skills: Writing pseudocode, Conditional statements, Looping structures</p>
-            <pre><code>FUNCTION main()
+                <article class="card">
+                    <h3>Expense Tracker Flowchart</h3>
+                    <p class="artifact-meta">Source activity: Baon and Expense Tracker | Type: Flowchart | Skills: Flowchart design, Logical thinking, Decision-making</p>
+                    <figure>
+                        <img src="assets/images/Expense%20Summary%20Report%20Workflowchart.png" alt="Flowchart of an expense tracker menu loop: after loading records, the program shows seven options, reads a choice, runs the matching function, and returns to the loop until option 7 saves and exits" width="1200" height="1245">
+                    </figure>
+                    <p><strong>What I did:</strong> I created a flowchart illustrating the main workflow of the Baon and Expense Tracker, showing how the program loads records, displays the menu, processes user choices through different functions, handles invalid inputs, and saves the records before exiting.</p>
+                    <p><strong>What I learned:</strong> I learned how to organize a program's workflow using flowcharts, apply looping and decision-making structures, and understand how different functions work together to make a program run efficiently.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Expense Tracker Algorithm</h3>
+                    <p class="artifact-meta">Source activity: Pseudocode for the Baon and Expense Tracker | Type: Pseudocode | Skills: Writing pseudocode, Conditional statements, Looping structures</p>
+                    <pre><code>FUNCTION main()
     records = load_records()
     write_log("START", number of records + " records loaded")
     LOOP forever
@@ -72,30 +76,33 @@
             DISPLAY "Invalid choice. Try again."
 
 START: call main()</code></pre>
-            <p><strong>What I did:</strong> I created the main pseudocode for the Baon and Expense Tracker, outlining how the program loads saved records, displays a menu, accepts user choices, executes the corresponding functions, handles invalid inputs, and saves the records before exiting.</p>
-            <p><strong>What I learned:</strong> I learned how to write pseudocode to organize a program's instructions, use conditional statements and loops, handle user input, and understand how different functions work together to perform tasks in an expense tracker.</p>
-        </article>
-    </div>
-</section>
+                    <p><strong>What I did:</strong> I created the main pseudocode for the Baon and Expense Tracker, outlining how the program loads saved records, displays a menu, accepts user choices, executes the corresponding functions, handles invalid inputs, and saves the records before exiting.</p>
+                    <p><strong>What I learned:</strong> I learned how to write pseudocode to organize a program's instructions, use conditional statements and loops, handle user input, and understand how different functions work together to perform tasks in an expense tracker.</p>
+                </article>
 
-<section id="systems-cli">
-    <h2>Systems and Command Line</h2>
-    <div class="cards-grid">
-        <article class="card">
-            <h3>Basic Network Diagram</h3>
-            <p class="artifact-meta">Source activity: Number Systems and Data Representation | Type: Conversion Table | Skills: Binary conversion, decimal conversion, hexadecimal conversion</p>
-            <figure>
-                <img src="assets\images\Binary to Decimal Conversion Table.png" alt="Table converting five decimal numbers to binary and hexadecimal" width="900" height="500">
-                <figcaption>Five decimal numbers converted to binary and hexadecimal.</figcaption>
-            </figure>
-            <p><strong>What I did:</strong> I created a conversion table showing how decimal numbers can be represented in binary and hexadecimal. I practiced converting numbers between these different number systems.</p>
-            <p><strong>What I learned:</strong> I learned that computers use binary to represent data, and that hexadecimal provides a shorter and more readable way to express binary values.</p>
-        </article>
-        
-        <article class="card">
-            <h3>Setting Up My Project from the Command Line</h3>
-            <p class="artifact-meta">Source activity: Web-Based E-Portfolio Final Project | Type: Command-line session | Skills: Directory navigation, folder creation, file management</p>
-            <pre><code>mkdir FP_Olivares
+            </div>
+        </section>
+
+        <!-- Systems and Command Line -->
+        <section id="systems-cli" class="project-group">
+            <h2>Systems and Command Line</h2>
+            <div class="cards-grid">
+
+                <article class="card">
+                    <h3>Binary, Decimal, and Hexadecimal Conversion Table</h3>
+                    <p class="artifact-meta">Source activity: Number Systems and Data Representation | Type: Conversion Table | Skills: Binary conversion, Decimal conversion, Hexadecimal conversion</p>
+                    <figure>
+                        <img src="assets/images/Binary%20to%20Decimal%20Conversion%20Table.png" alt="Table converting five decimal numbers to binary and hexadecimal" width="900" height="500">
+                        <figcaption>Five decimal numbers converted to binary and hexadecimal.</figcaption>
+                    </figure>
+                    <p><strong>What I did:</strong> I created a conversion table showing how decimal numbers can be represented in binary and hexadecimal. I practiced converting numbers between these different number systems.</p>
+                    <p><strong>What I learned:</strong> I learned that computers use binary to represent data, and that hexadecimal provides a shorter and more readable way to express binary values.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Setting Up My Project from the Command Line</h3>
+                    <p class="artifact-meta">Source activity: Web-Based E-Portfolio Final Project | Type: Command-line session | Skills: Directory navigation, Folder creation, File management</p>
+                    <pre><code>mkdir FP_Olivares
 cd FP_Olivares
 mkdir evidence
 cd cccs101-portfolio
@@ -103,48 +110,54 @@ ls
 cp components_demo.html index.html
 rm components_demo.html
 ls css</code></pre>
-            <p><strong>What I did:</strong> I used Git Bash to set up my e-portfolio project by creating folders, navigating directories, and organizing files. I also practiced copying and removing files using command-line instructions.</p>
-            <p><strong>What I learned:</strong> I learned how to use basic Git Bash commands such as mkdir, cd, ls, cp, and rm to manage project files and directories without using the graphical interface.</p>
-        </article>
-    </div>
-</section>
+                    <p><strong>What I did:</strong> I used Git Bash to set up my e-portfolio project by creating folders, navigating directories, and organizing files. I also practiced copying and removing files using command-line instructions.</p>
+                    <p><strong>What I learned:</strong> I learned how to use basic Git Bash commands such as mkdir, cd, ls, cp, and rm to manage project files and directories without using the graphical interface.</p>
+                </article>
 
-<section id="networking-security">
-    <h2>Networking and Security</h2>
-    <div class="cards-grid">
-        <article class="card">
-            <h3>Basic Network Diagram</h3>
-            <p class="artifact-meta">Source activity: Computer Networking Fundamentals | Type: Network Diagram | Skills: Network identification, understanding connections, network topology</p>
-            <figure>
-                <img src="assets\images\Computer Networking Fundamentals.png" alt="A simple home network showing how devices connect to the internet." width="900" height="500">
-                <figcaption>Five decimal numbers converted to binary and hexadecimal.</figcaption>
-            </figure>
-            <p><strong>What I did:</strong> I created a basic network diagram showing how different devices connect to the internet through a Wi-Fi router. I identified the role of the router in connecting multiple devices.</p>
-            <p><strong>What I learned:</strong> I learned that a router allows multiple devices to share an internet connection and communicate through a network.</p>
-        <article class="card">
-    <h3>Cybersecurity and Safe Browsing Guidelines</h3>
-    <p class="artifact-meta">Source activity: Computer Ethics and Cybersecurity | Type: Cybersecurity Checklist | Skills: Password security, threat awareness, responsible internet usage</p>
-    <figure>
-        <ul>
-            <li>Use strong and unique passwords for every account. Never share your passwords with others.</li>
-            <li>Avoid clicking suspicious links or opening emails from unknown senders to prevent phishing attacks.</li>
-            <li>Enable two-factor authentication (2FA) to add an extra layer of security to your accounts.</li>
-            <li>Check for HTTPS before entering personal or sensitive information on a website.</li>
-            <li>Keep your operating system, applications, and antivirus software updated to protect against security threats.</li>
-        </ul>
-        <figcaption>Five essential cybersecurity and safe browsing practices for protecting personal information and online accounts.</figcaption>
-    </figure>
-    <p><strong>What I did:</strong> I created a list of five cybersecurity and safe browsing guidelines that explain how to protect personal information, secure online accounts, and avoid common internet threats.</p>
-    <p><strong>What I learned:</strong> I learned that practicing simple security habits, such as using strong passwords and avoiding suspicious links, can help prevent cyberattacks and protect my personal information online.</p>
-</article>
-</div>
-</section>
+            </div>
+        </section>
 
-</main>
+        <!-- Networking and Security -->
+        <section id="networking-security" class="project-group">
+            <h2>Networking and Security</h2>
+            <div class="cards-grid">
 
-<footer class="site-footer">
-    <p>&copy; 2026 Louise | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
-    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
-</footer>
+                <article class="card">
+                    <h3>Basic Network Diagram</h3>
+                    <p class="artifact-meta">Source activity: Computer Networking Fundamentals | Type: Network Diagram | Skills: Network identification, Understanding connections, Network topology</p>
+                    <figure>
+                        <img src="assets/images/Computer%20Networking%20Fundamentals.png" alt="A simple home network showing how devices connect to the internet" width="900" height="500">
+                        <figcaption>A simple home network where devices connect to the internet through a Wi-Fi router.</figcaption>
+                    </figure>
+                    <p><strong>What I did:</strong> I created a basic network diagram showing how different devices connect to the internet through a Wi-Fi router. I identified the role of the router in connecting multiple devices.</p>
+                    <p><strong>What I learned:</strong> I learned that a router allows multiple devices to share an internet connection and communicate through a network.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Cybersecurity and Safe Browsing Guidelines</h3>
+                    <p class="artifact-meta">Source activity: Computer Ethics and Cybersecurity | Type: Cybersecurity Checklist | Skills: Password security, Threat awareness, Responsible internet usage</p>
+                    <figure>
+                        <ul>
+                            <li>Use strong and unique passwords for every account. Never share your passwords with others.</li>
+                            <li>Avoid clicking suspicious links or opening emails from unknown senders to prevent phishing attacks.</li>
+                            <li>Enable two-factor authentication (2FA) to add an extra layer of security to your accounts.</li>
+                            <li>Check for HTTPS before entering personal or sensitive information on a website.</li>
+                            <li>Keep your operating system, applications, and antivirus software updated to protect against security threats.</li>
+                        </ul>
+                        <figcaption>Five essential cybersecurity and safe browsing practices for protecting personal information and online accounts.</figcaption>
+                    </figure>
+                    <p><strong>What I did:</strong> I created a list of five cybersecurity and safe browsing guidelines that explain how to protect personal information, secure online accounts, and avoid common internet threats.</p>
+                    <p><strong>What I learned:</strong> I learned that practicing simple security habits, such as using strong passwords and avoiding suspicious links, can help prevent cyberattacks and protect my personal information online.</p>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Louise | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+        <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
+    </footer>
 </body>
 </html>

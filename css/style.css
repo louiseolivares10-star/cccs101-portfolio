@@ -51,7 +51,7 @@ body {
     align-items: center;
     padding: 1.25rem 2rem;
     background-color: #ffffff;
-    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 7px solid #683e00;
 }
 
 .logo a {
@@ -100,14 +100,15 @@ body {
 }
 
 .hero-section h1 {
-    font-size: 2.25rem;
-    color: #0f172a;
+    font-size: 3rem;
+    color: #ffc400;
     margin-bottom: 0.75rem;
+    -webkit-text-stroke: 1px var(--color-dark);
 }
 
 .subtitle {
     font-size: 1.125rem;
-    color: #64748b;
+    color: #ffffff;
     margin-bottom: 1rem;
     font-weight: 500;
 }
@@ -169,8 +170,9 @@ body {
 .section-title,
 .project-group > h2 {
     font-size: 1.5rem;
-    color: #0f172a;
+    color: #ffffff;
     margin-bottom: 1rem;
+    text-shadow: 3px 3px 0 #000000;
 }
 
 /* Project cards have no bottom link, so keep their content at the top.
@@ -352,10 +354,11 @@ thead th {
 .reflection {
     background-color: var(--color-surface);
     border: 1px solid var(--color-border);
-    border-left: 4px solid var(--color-primary);
+    border-left: 4px solid var(--color-brown);
     border-radius: var(--radius);
     padding: 1.5rem;
     margin-bottom: 1.5rem;
+    box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.4);
 }
 
 .reflection h3 {
@@ -376,5 +379,168 @@ thead th {
 
     .card:hover {
         transform: none;
+    }
+}
+
+.quick-facts h2 {
+    margin-bottom: 5px;
+}
+
+.quick-facts p {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+
+
+@font-face{
+    font-family: 'minecraft';
+    src: url(Minecrafter-MA3Dw.ttf)
+}
+
+h1 {
+    font-family: 'minecraft';
+}
+
+h1 {
+    background-color: rgba(0, 0, 0, 0.3);
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius);
+}
+
+body{
+    background-image: url(minecraft\ background.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.white {
+    color: #ffffff;
+}
+
+h2.white {
+    color: #ffffff;
+    text-shadow: 3px 3px 0 #000000;
+}
+
+.yellow{
+    color: #ffc400;
+    -webkit-text-stroke: 1px var(--color-dark);
+}
+
+.profile.card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.profile.card img {
+    width: 200px;
+    height: auto;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.profile.card div {
+    flex: 1;
+}
+
+@media (max-width: 600px) {
+    .profile.card {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+.card dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.5rem 1.5rem;
+}
+
+.card dt {
+    font-weight: bold;
+}
+
+.card dd {
+    margin: 0;
+}
+
+.card {
+    margin-bottom: 1rem;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    align-items: start;
+}
+
+.about-grid .card {
+    margin-bottom: 0;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    align-items: stretch;
+}
+
+@media (max-width: 600px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.about-grid {
+    margin-bottom: 1rem;
+}
+
+.quick-facts p {
+    margin: 0 0 0.25rem;
+    line-height: 1.4;
+}
+
+.card ul {
+    padding-left: 1.25rem;
+}
+.card h2 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+:root {
+    --color-brown: #ffbb00;
+}
+.card {
+    border: 5px solid var(--color-brown);
+}
+
+.card {
+    box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.4);
+}
+
+.hero-section {
+    position: relative;
+}
+
+.hero-side-image {
+    position: absolute;
+    left: -13rem;
+    top: 224%;
+    transform: translateY(-50%);
+    width: 120px;
+    height: auto;
+}
+
+@media (max-width: 900px) {
+    .hero-side-image {
+        display: none;
     }
 }
