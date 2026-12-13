@@ -529,18 +529,3 @@ h2.white {
 .hero-section {
     position: relative;
 }
-
-.hero-side-image {
-    position: absolute;
-    left: -13rem;
-    top: 224%;
-    transform: translateY(-50%);
-    width: 120px;
-    height: auto;
-}
-
-@media (max-width: 900px) {
-    .hero-side-image {
-        display: none;
-    }
-}
